@@ -1,0 +1,22 @@
+# Normalise text to LF in the repository and in every checkout, whatever the
+# developer's platform or core.autocrlf setting. Without this, a Windows
+# checkout converts to CRLF and a macOS/Linux collaborator sees whole-file
+# diffs on lines nobody changed.
+* text=auto eol=lf
+
+# Binary assets: never touch their bytes.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
+*.mp3 binary
+*.mp4 binary
+*.jks binary
+*.keystore binary
+*.p12 binary
